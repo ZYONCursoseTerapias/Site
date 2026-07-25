@@ -9,7 +9,7 @@ const navLinks = [
   { label: 'Atendimentos', href: '#atendimentos' },
   { label: 'Cursos', href: '#cursos-formacoes' },
   { label: 'Quem sou eu', href: '#sobre' },
-  { label: 'Orientação Intuitiva', href: '#app' },
+  { label: 'Teste seu Perfil Aqui', href: '#app' },
 ];
 
 export default function SiteNavbar() {
@@ -32,19 +32,15 @@ export default function SiteNavbar() {
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-8 py-4 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center">
           <Image
-            src="/assets/Logotipo.jpg"
-            alt="Logotipo Sandrä Costa"
-            width={45}
-            height={45}
+            src="/assets/logo-completa.jpg"
+            alt="Sandrä Costa — Terapeuta Holística"
+            width={120}
+            height={80}
             priority
-            className="h-[45px] w-[45px] object-contain"
+            className="h-[64px] w-auto object-contain"
           />
-          <div className="flex flex-col leading-tight">
-            <span className="font-cursive text-[22px] text-[#1E6F30] leading-tight">Sandrä Costa</span>
-            <span className="font-display text-[8px] tracking-[0.22em] text-[#6CC24A]/80">TERAPEUTA HOLÍSTICA</span>
-          </div>
         </Link>
 
         {/* Desktop nav */}

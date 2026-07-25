@@ -75,7 +75,7 @@ export default function SiteFooter() {
               ['Atendimentos Terapêuticos', '#atendimentos'],
               ['Cursos de Desenvolvimento', '#cursos-desenvolvimento'],
               ['Formações Terapêuticas', '#cursos-formacoes'],
-              ['Orientação Intuitiva Diária', '#app'],
+              ['Teste seu Perfil Aqui', '#app'],
               ['Quem sou eu', '#sobre'],
             ].map(([label, href]) => (
               <li key={label}>
@@ -114,7 +114,7 @@ export default function SiteFooter() {
             <li className="flex gap-2.5 items-start">
               <IconClock size={17} className="shrink-0 mt-0.5" style={{ color: '#6CC24A' }} />
               <span className="text-[15px] leading-[1.7]" style={{ color: '#000000' }}>
-                Exclusivamente com horário agendado
+                Os Atendimentos são realizados somente com horário agendado
               </span>
             </li>
           </ul>
