@@ -11,7 +11,7 @@ import {
 const testes = [
   { icon: IconUser,              label: 'Guia da Personalidade',               status: 'disponível',    href: 'https://guiadapersonalidade.terapeutasandracosta.com/' },
   { icon: IconTestPipe,          label: 'Mapa dos Sabotadores',                status: 'disponível',    href: 'https://sabotadores-one.vercel.app/' },
-  { icon: IconActivityHeartbeat, label: 'Raio X da Realidade',                 status: 'disponível',    href: 'https://raio-x-da-realidade.vercel.app/' },
+  { icon: IconActivityHeartbeat, label: 'Raio X da Realidade',                 status: 'disponível',    href: 'https://raioxdarealidade.terapeutasandracosta.com/' },
   { icon: IconStars,             label: 'Análise parcial — Mapa Astral',       status: 'desenvolvimento', href: null },
   { icon: IconStars,             label: 'Análise parcial — Mapa Numerológico', status: 'desenvolvimento', href: null },
 ];
